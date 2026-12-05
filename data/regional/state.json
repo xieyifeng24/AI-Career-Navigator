@@ -1,7 +1,7 @@
 {
-  "last_attempt": "2026-11-21T12:48:23.124691+00:00",
-  "next_due": "2026-12-05T12:48:23.124691+00:00",
-  "version": "regional-67832f645fea622e",
+  "last_attempt": "2026-12-05T13:29:25.864816+00:00",
+  "next_due": "2026-12-19T13:29:25.864816+00:00",
+  "version": "regional-ddf173d039a5c1b8",
   "sources": {
     "onet": {
       "status": "official-file-import",
@@ -12,15 +12,15 @@
     },
     "dosm": {
       "status": "verified-api",
-      "checked_at": "2026-11-21T12:48:23.124691+00:00",
-      "last_success": "2026-11-21T12:48:23.124691+00:00",
+      "checked_at": "2026-12-05T13:29:25.864816+00:00",
+      "last_success": "2026-12-05T13:29:25.864816+00:00",
       "reference_period": "2025",
       "source_version": null
     },
     "world_bank": {
       "status": "verified-api",
-      "checked_at": "2026-11-21T12:48:23.124691+00:00",
-      "last_success": "2026-11-21T12:48:23.124691+00:00",
+      "checked_at": "2026-12-05T13:29:25.864816+00:00",
+      "last_success": "2026-12-05T13:29:25.864816+00:00",
       "reference_period": "2025",
       "source_version": "World Bank API source 2; last updated 2026-11-11"
     },
